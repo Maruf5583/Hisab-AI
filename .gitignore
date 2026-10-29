@@ -9,8 +9,6 @@ __pycache__/
 *.pyd
 
 # Environment variables and secrets
-.env
-.env.local
 .env.*.local
 *.pem
 *.key
@@ -56,7 +54,6 @@ htmlcov/
 .ruff_cache/
 
 # IDE and editors
-.vscode/
 .idea/
 *.sublime-project
 *.sublime-workspace
@@ -72,3 +69,5 @@ frontend/.env.local
 # Agent instructions
 AGENT.md
 agent.md
+config.bat
+node_modules
